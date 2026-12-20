@@ -1,7 +1,7 @@
 {
   "$schema": "https://evrd.sh/api/networks/v1.schema.json",
   "version": 1,
-  "updated": "2026-10-19T12:00:00Z",
+  "updated": "2026-12-20T18:41:41Z",
   "networks": [
     {
       "id": "libera",
@@ -1102,6 +1102,15 @@
       "servers": [{ "host": "irc.zurna.net", "port": 6667, "tls": false }],
       "tags": ["turkish"],
       "region": "TR"
+    },
+    {
+      "id": "bashfail",
+      "name": "BashFail",
+      "description": "Independent, privacy-focused IRC network accessible over clearnet, Tor, I2P and Yggdrasil.",
+      "homepage": "https://bash.fail/",
+      "servers": [{ "host": "irc.bash.fail", "port": 6697, "tls": true }],
+      "sasl": true,
+      "tags": ["privacy", "tor", "i2p", "yggdrasil"]
     }
   ]
 }
